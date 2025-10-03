@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_gravity="center">
+
+    <TextView
+        android:id="@+id/txtNomTienda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tienda"
+        android:layout_margin="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:textSize="26dp"
+        />
+
+    <TextView
+        android:id="@+id/Fecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fechas"
+        android:layout_margin="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:textSize="26dp"/>
+
+    <TextView
+        android:id="@+id/txtventa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ventas"
+        android:layout_margin="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:textSize="26dp"/>
+
+
+</LinearLayout>
